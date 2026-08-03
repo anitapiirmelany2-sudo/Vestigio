@@ -1,0 +1,61 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease,
+    transform 0.15s ease;
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn:not(:disabled):active {
+  transform: translateY(1px);
+}
+
+.btn--primary {
+  color: var(--color-bg);
+  background: linear-gradient(135deg, var(--color-copper-light), var(--color-copper));
+  border-color: var(--color-copper);
+}
+
+.btn--primary:not(:disabled):hover {
+  background: linear-gradient(135deg, #d4956a, var(--color-copper-light));
+}
+
+.btn--secondary {
+  color: var(--color-copper-light);
+  background: transparent;
+  border-color: var(--color-copper-dim);
+}
+
+.btn--secondary:not(:disabled):hover {
+  background: rgba(184, 115, 51, 0.08);
+  border-color: var(--color-copper);
+}
+
+.btn--ghost {
+  color: var(--color-text-muted);
+  background: transparent;
+  border-color: transparent;
+}
+
+.btn--ghost:not(:disabled):hover {
+  color: var(--color-text);
+  background: rgba(255, 255, 255, 0.04);
+}

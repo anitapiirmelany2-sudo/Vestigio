@@ -1,0 +1,107 @@
+.archivo-historico__filters {
+  margin-bottom: 2rem;
+}
+
+.archivo-historico__search {
+  width: 100%;
+  max-width: 28rem;
+  padding: 0.875rem 1.125rem;
+  font-family: var(--font-sans);
+  font-size: 0.925rem;
+  color: var(--color-text);
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--color-border);
+  border-radius: 2px;
+  outline: none;
+  transition: border-color 0.25s ease;
+}
+
+.archivo-historico__search::placeholder {
+  color: var(--color-text-subtle);
+}
+
+.archivo-historico__search:focus {
+  border-color: var(--color-copper-dim);
+}
+
+.archivo-historico__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.archivo-historico__item {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--color-border);
+  border-radius: 2px;
+  transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.archivo-historico__item:hover {
+  border-color: var(--color-copper-dim);
+  transform: translateY(-2px);
+}
+
+.archivo-historico__thumbnail {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 16 / 10;
+  background: linear-gradient(135deg, rgba(184, 115, 51, 0.15), rgba(10, 10, 10, 0.8));
+}
+
+.archivo-historico__thumbnail-icon {
+  font-size: 2rem;
+  color: var(--color-copper-dim);
+  opacity: 0.6;
+}
+
+.archivo-historico__body {
+  padding: 1.25rem 1.5rem 1.5rem;
+}
+
+.archivo-historico__year {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  color: var(--color-copper);
+}
+
+.archivo-historico__body h3 {
+  margin: 0 0 0.35rem;
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.archivo-historico__entrevistado {
+  margin: 0 0 0.75rem;
+  font-size: 0.8rem;
+  font-style: italic;
+  color: var(--color-text-subtle);
+}
+
+.archivo-historico__desc {
+  margin: 0;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--color-text-muted);
+}
+
+.archivo-historico__note {
+  margin: 0;
+  padding: 1rem 1.25rem;
+  font-size: 0.8rem;
+  font-style: italic;
+  color: var(--color-text-subtle);
+  background: rgba(184, 115, 51, 0.05);
+  border-left: 2px solid var(--color-copper-dim);
+  border-radius: 0 2px 2px 0;
+}
